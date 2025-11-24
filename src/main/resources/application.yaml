@@ -9,7 +9,7 @@ spring:
     config:
       server:
         git:
-          uri: https://github.com/amitpatel-yourrepo/config-repo.git
+          uri: https://github.com/amitsdlv1234/My_Config_Server.git
           clone-on-start: true
           default-label: main
           force-pull: true
